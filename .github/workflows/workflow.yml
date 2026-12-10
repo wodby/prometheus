@@ -19,7 +19,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  PROMETHEUS313: '3.13.5'
+  PROMETHEUS313: '3.13.7'
 
 jobs:
   setup:
